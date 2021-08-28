@@ -7,6 +7,7 @@ This document aims to  guide python learning for a newbie by practicing problem
     *   [Python setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#python-setup)
     *   [IDE setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#ide-setup)
 *   [Levels](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#levels)
+    *   [Level 0](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#level-0)
 
 # **Getting Started**
 
