@@ -2,9 +2,9 @@
 There are 3 options to learn python,
 
 
-* Tutorialspoint and w3 schools are easier and better option to get started, it’s simple and easier to understand, not much of detail, this is recommended to get started quick,
- https://www.tutorialspoint.com/python/index.htm 
- https://www.w3schools.com/python/default.asp  - You can learn and practice in browser itself
+* Tutorialspoint and w3 schools are easier and better option to get started, it’s simple and easier to understand, not much of detail, this is recommended to get started quick,  
+ https://www.tutorialspoint.com/python/index.htm  
+ https://www.w3schools.com/python/default.asp  - You can learn and practice in browser itself  
 
 * From Google, from experts, it’s a bit lengthy, they are few lecture videos here which talks about python in detail,  
 https://developers.google.com/edu/python 
