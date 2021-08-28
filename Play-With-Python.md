@@ -4,9 +4,9 @@ This document aims to  guide python learning for a newbie by practicing problem
 
 *   [Getting Started](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#getting-started)
     *   [Courses](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#courses)
-    *   [Python setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/_edit#python-setup)
-    *   [IDE setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/_edit#ide-setup)
-*   Levels
+    *   [Python setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#python-setup)
+    *   [IDE setup](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#ide-setup)
+*   [Levels](https://github.com/99products/Play-With-Python/wiki/Play-With-Python/#levels)
 
 # **Getting Started**
 
@@ -48,7 +48,5 @@ If you have less configuration laptop, try visual studio code or sublime text ed
 # Levels
 
 We start with learning the basics and solving simple problems to do a real time project on your own, host it in server and showcase in 99products
-
-\<!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 <table><tbody><tr><td><strong>Level</strong></td><td><strong>Objective</strong></td><td><strong>Details</strong></td><td>&nbsp;</td></tr><tr><td>0</td><td>Fundamentals of programming</td><td>Understand what is variable, function, loopstry to write a "Hello world" and solve simple math problems like fibonacci</td><td>&nbsp;</td></tr><tr><td>1</td><td>Learn modules<br><i>File/json handling</i></td><td>Json is fundamental mode of communication or configuration between systems.Learn to read,write from file</td><td>&nbsp;</td></tr><tr><td>2</td><td>Interface with the world<br><i>Working with excel</i><br><i>Networking</i></td><td>Learn to read data from web, understand HTTP protocols</td><td>&nbsp;</td></tr><tr><td>3</td><td>Sample Projects</td><td>A real world usecase, just begin with a sample.<br>Few samples are,<br>1. A telegram bot<br>2. a Web scraper<br>3. An automated crypto trading</td><td>&nbsp;</td></tr><tr><td>4</td><td>Hosting<br><i>Github</i><br><i>Server hosting</i></td><td>What is github and how to maintain our own repo.<br>What is Server, how do you host in <a href="http://deta.sh/">deta.sh</a></td><td>&nbsp;</td></tr><tr><td>5</td><td>Three tier of a simple application</td><td>Frontend<br>Backend<br>Database</td><td>&nbsp;</td></tr><tr><td>6</td><td>Build and showcase</td><td>Build on your own idea and be part of 99products team, and get recognized to showcase in your profile</td><td>&nbsp;</td></tr></tbody></table>
